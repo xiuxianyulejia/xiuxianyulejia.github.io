@@ -1,0 +1,6 @@
+# 站点配置（Hugo）
+# TODO: 把 baseURL 里的 YOUR_USERNAME 替换成你的 GitHub 用户名
+baseURL = 'https://YOUR_USERNAME.github.io/'
+languageCode = 'zh-cn'
+title = '我的技术博客'
+relativeURLs = true
