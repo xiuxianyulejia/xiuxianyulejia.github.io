@@ -17,6 +17,6 @@ description: 一条命令跑完锁定检查、采样与落盘。
 - [第一条命令](./01-first-command.md) — 从配置到 `raw.bin` 的最小闭环。
 
 <ChapterNav>
-  <ChapterLink href="/wavebench/projects/toolkit" dir="prev">P-03 项目首页</ChapterLink>
-  <ChapterLink href="/wavebench/projects/toolkit/capture-cli/01-first-command" dir="next">第一条命令</ChapterLink>
+  <ChapterLink href="/projects/toolkit" dir="prev">P-03 项目首页</ChapterLink>
+  <ChapterLink href="/projects/toolkit/capture-cli/01-first-command" dir="next">第一条命令</ChapterLink>
 </ChapterNav>

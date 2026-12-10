@@ -22,6 +22,6 @@ description: 曾被写进教程的"前端噪声"结论，今天被证明是电�
 </InfoCard>
 
 <ChapterNav>
-  <ChapterLink href="/wavebench/projects/lab-rack/power" dir="prev">S-01 供电与噪声</ChapterLink>
-  <ChapterLink href="/wavebench/projects/lab-rack/network" dir="next">S-02 网络与时钟分发</ChapterLink>
+  <ChapterLink href="/projects/lab-rack/power" dir="prev">S-01 供电与噪声</ChapterLink>
+  <ChapterLink href="/projects/lab-rack/network" dir="next">S-02 网络与时钟分发</ChapterLink>
 </ChapterNav>

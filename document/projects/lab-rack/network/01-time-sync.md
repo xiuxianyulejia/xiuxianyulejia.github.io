@@ -22,6 +22,6 @@ description: 采样率数字本身不能保证两台设备落在同一把尺子�
 </InfoCard>
 
 <ChapterNav>
-  <ChapterLink href="/wavebench/projects/lab-rack/network" dir="prev">S-02 网络与时钟分发</ChapterLink>
-  <ChapterLink href="/wavebench/projects/toolkit" dir="next">P-03 工具箱</ChapterLink>
+  <ChapterLink href="/projects/lab-rack/network" dir="prev">S-02 网络与时钟分发</ChapterLink>
+  <ChapterLink href="/projects/toolkit" dir="next">P-03 工具箱</ChapterLink>
 </ChapterNav>

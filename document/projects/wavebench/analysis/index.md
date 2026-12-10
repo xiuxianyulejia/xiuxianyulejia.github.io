@@ -23,6 +23,6 @@ description: FFT 窗函数、分辨率与泄漏的取舍。
 - [窗函数选错导致的误判](./01-window-choice.md) — 两个相距 8 kHz 的峰被矩形窗旁瓣盖住。
 
 <ChapterNav>
-  <ChapterLink href="/wavebench/projects/wavebench/pipeline" dir="prev">S-02 数据与落盘</ChapterLink>
-  <ChapterLink href="/wavebench/projects/wavebench/analysis/01-window-choice" dir="next">窗函数选错导致的误判</ChapterLink>
+  <ChapterLink href="/projects/wavebench/pipeline" dir="prev">S-02 数据与落盘</ChapterLink>
+  <ChapterLink href="/projects/wavebench/analysis/01-window-choice" dir="next">窗函数选错导致的误判</ChapterLink>
 </ChapterNav>

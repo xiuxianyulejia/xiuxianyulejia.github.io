@@ -29,6 +29,6 @@ runs/<date>-<topic>/
 - [落盘格式定版](./01-storage-format.md) — 为什么元数据不塞进二进制头。
 
 <ChapterNav>
-  <ChapterLink href="/wavebench/projects/wavebench" dir="prev">P-01 项目首页</ChapterLink>
-  <ChapterLink href="/wavebench/projects/wavebench/pipeline/01-storage-format" dir="next">落盘格式定版</ChapterLink>
+  <ChapterLink href="/projects/wavebench" dir="prev">P-01 项目首页</ChapterLink>
+  <ChapterLink href="/projects/wavebench/pipeline/01-storage-format" dir="next">落盘格式定版</ChapterLink>
 </ChapterNav>

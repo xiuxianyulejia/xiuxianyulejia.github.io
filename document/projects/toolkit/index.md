@@ -26,6 +26,6 @@ description: 把重复劳动变成命令：采集、归档、复现检查。
 </InfoCard>
 
 <ChapterNav>
-  <ChapterLink href="/wavebench/projects/" dir="prev">项目地图</ChapterLink>
-  <ChapterLink href="/wavebench/projects/toolkit/capture-cli" dir="next">S-01 采集命令行</ChapterLink>
+  <ChapterLink href="/projects/" dir="prev">项目地图</ChapterLink>
+  <ChapterLink href="/projects/toolkit/capture-cli" dir="next">S-01 采集命令行</ChapterLink>
 </ChapterNav>

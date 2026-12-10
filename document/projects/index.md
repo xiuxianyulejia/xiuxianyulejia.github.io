@@ -28,6 +28,6 @@ description: 三个大项目，各自一条主线；点进去再按小项目逐�
 <ProjectTree />
 
 <ChapterNav>
-  <ChapterLink href="/wavebench/" dir="prev">回到首页</ChapterLink>
-  <ChapterLink href="/wavebench/projects/wavebench" dir="next">P-01 WaveBench 信号实验台</ChapterLink>
+  <ChapterLink href="/" dir="prev">回到首页</ChapterLink>
+  <ChapterLink href="/projects/wavebench" dir="next">P-01 WaveBench 信号实验台</ChapterLink>
 </ChapterNav>

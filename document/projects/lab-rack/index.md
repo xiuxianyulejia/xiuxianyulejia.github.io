@@ -30,6 +30,6 @@ description: 机柜、供电、网络与时钟分发：让设备在同一把尺�
 先看 [供电与噪声](./power/) 的失败复盘：它被推翻过一次结论，正好说明为什么证据要留原始文件。
 
 <ChapterNav>
-  <ChapterLink href="/wavebench/projects/" dir="prev">项目地图</ChapterLink>
-  <ChapterLink href="/wavebench/projects/lab-rack/power" dir="next">S-01 供电与噪声</ChapterLink>
+  <ChapterLink href="/projects/" dir="prev">项目地图</ChapterLink>
+  <ChapterLink href="/projects/lab-rack/power" dir="next">S-01 供电与噪声</ChapterLink>
 </ChapterNav>

@@ -56,6 +56,6 @@ description: 采样链路看似在工作，实际输出的是一串没有时间�
 </InfoCard>
 
 <ChapterNav>
-  <ChapterLink href="/wavebench/projects/wavebench/front-end/01-first-light" dir="prev">第一次点亮</ChapterLink>
-  <ChapterLink href="/wavebench/projects/wavebench/pipeline" dir="next">S-02 数据与落盘</ChapterLink>
+  <ChapterLink href="/projects/wavebench/front-end/01-first-light" dir="prev">第一次点亮</ChapterLink>
+  <ChapterLink href="/projects/wavebench/pipeline" dir="next">S-02 数据与落盘</ChapterLink>
 </ChapterNav>

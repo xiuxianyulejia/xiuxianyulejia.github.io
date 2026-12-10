@@ -25,6 +25,6 @@ description: 原始样本和元数据必须同目录、同版本号，缺一不�
 </InfoCard>
 
 <ChapterNav>
-  <ChapterLink href="/wavebench/projects/wavebench/pipeline" dir="prev">S-02 数据与落盘</ChapterLink>
-  <ChapterLink href="/wavebench/projects/wavebench/analysis" dir="next">S-03 谱分析</ChapterLink>
+  <ChapterLink href="/projects/wavebench/pipeline" dir="prev">S-02 数据与落盘</ChapterLink>
+  <ChapterLink href="/projects/wavebench/analysis" dir="next">S-03 谱分析</ChapterLink>
 </ChapterNav>

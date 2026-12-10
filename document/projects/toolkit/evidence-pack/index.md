@@ -17,6 +17,6 @@ description: 把配置、原始样本、图与元数据包成可复核目录。
 - [一个包该装什么](./01-bundle.md) — 四样东西缺一不可。
 
 <ChapterNav>
-  <ChapterLink href="/wavebench/projects/toolkit/capture-cli" dir="prev">S-01 采集命令行</ChapterLink>
-  <ChapterLink href="/wavebench/projects/toolkit/evidence-pack/01-bundle" dir="next">一个包该装什么</ChapterLink>
+  <ChapterLink href="/projects/toolkit/capture-cli" dir="prev">S-01 采集命令行</ChapterLink>
+  <ChapterLink href="/projects/toolkit/evidence-pack/01-bundle" dir="next">一个包该装什么</ChapterLink>
 </ChapterNav>

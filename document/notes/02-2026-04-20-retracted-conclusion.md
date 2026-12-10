@@ -14,6 +14,6 @@ description: 曾被写进教程的"前端噪声"结论，今天被证明是电�
 被推翻的判断留档，比只留正确结论更能让人相信后面的结论。完整的复盘放在 [家庭实验室 / 供电与噪声](../projects/lab-rack/power/01-ripple.md)。
 
 <ChapterNav>
-  <ChapterLink href="/wavebench/notes/01-2026-04-17-first-spectrum" dir="prev">第一次看到干净的谱线</ChapterLink>
-  <ChapterLink href="/wavebench/about" dir="next">关于本站</ChapterLink>
+  <ChapterLink href="/notes/01-2026-04-17-first-spectrum" dir="prev">第一次看到干净的谱线</ChapterLink>
+  <ChapterLink href="/about" dir="next">关于本站</ChapterLink>
 </ChapterNav>

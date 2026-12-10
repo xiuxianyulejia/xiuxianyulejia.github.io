@@ -23,6 +23,6 @@ description: 多设备共参考、时间戳对齐与远程采集。
 - [多设备时间对齐的三种时间](./01-time-sync.md) — 采样时钟、参考时钟、时间戳别混为一谈。
 
 <ChapterNav>
-  <ChapterLink href="/wavebench/projects/lab-rack/power" dir="prev">S-01 供电与噪声</ChapterLink>
-  <ChapterLink href="/wavebench/projects/lab-rack/network/01-time-sync" dir="next">多设备时间对齐的三种时间</ChapterLink>
+  <ChapterLink href="/projects/lab-rack/power" dir="prev">S-01 供电与噪声</ChapterLink>
+  <ChapterLink href="/projects/lab-rack/network/01-time-sync" dir="next">多设备时间对齐的三种时间</ChapterLink>
 </ChapterNav>

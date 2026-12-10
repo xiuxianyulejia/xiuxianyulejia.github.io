@@ -19,6 +19,6 @@ description: 配置、原始样本、元数据、由样本直接生成的图，�
 少了原始文件，图就只是图；少了元数据，数字就没有条件；少了配置，别人无法重做。四样一起打包，才叫证据。
 
 <ChapterNav>
-  <ChapterLink href="/wavebench/projects/toolkit/evidence-pack" dir="prev">S-02 证据归档器</ChapterLink>
-  <ChapterLink href="/wavebench/notes" dir="next">工程笔记</ChapterLink>
+  <ChapterLink href="/projects/toolkit/evidence-pack" dir="prev">S-02 证据归档器</ChapterLink>
+  <ChapterLink href="/notes" dir="next">工程笔记</ChapterLink>
 </ChapterNav>

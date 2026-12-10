@@ -31,6 +31,6 @@ description: 一个按项目组织的个人技术档案：项目是骨架，笔�
 沿用四档：`verified`（已验证）、`partial`（部分完成）、`planned`（计划中）、`blocked`（受阻）。"跑通一次"不等于已验证；换人按文档复现过才算。
 
 <ChapterNav>
-  <ChapterLink href="/wavebench/notes" dir="prev">工程笔记</ChapterLink>
-  <ChapterLink href="/wavebench/projects" dir="next">项目地图</ChapterLink>
+  <ChapterLink href="/notes" dir="prev">工程笔记</ChapterLink>
+  <ChapterLink href="/projects" dir="next">项目地图</ChapterLink>
 </ChapterNav>

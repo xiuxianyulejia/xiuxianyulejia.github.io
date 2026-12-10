@@ -17,6 +17,6 @@ description: 开关电源纹波如何耦合进模拟地，以及怎么量出来�
 - [一个被推翻的判断](./01-ripple.md) — 从"前端噪声"到"电源纹波"的复盘。
 
 <ChapterNav>
-  <ChapterLink href="/wavebench/projects/lab-rack" dir="prev">P-02 项目首页</ChapterLink>
-  <ChapterLink href="/wavebench/projects/lab-rack/power/01-ripple" dir="next">一个被推翻的判断</ChapterLink>
+  <ChapterLink href="/projects/lab-rack" dir="prev">P-02 项目首页</ChapterLink>
+  <ChapterLink href="/projects/lab-rack/power/01-ripple" dir="next">一个被推翻的判断</ChapterLink>
 </ChapterNav>

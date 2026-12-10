@@ -20,6 +20,6 @@ description: 两个相差很近的峰被矩形窗的旁瓣盖住了。
 代价是频率分辨率与幅值精度不可兼得。记录里把两次参数都留下，不删前一次——被推翻的判断留档，比只留正确结论更能让人相信后面的结论。
 
 <ChapterNav>
-  <ChapterLink href="/wavebench/projects/wavebench/analysis" dir="prev">S-03 谱分析</ChapterLink>
-  <ChapterLink href="/wavebench/projects/lab-rack" dir="next">P-02 家庭实验室</ChapterLink>
+  <ChapterLink href="/projects/wavebench/analysis" dir="prev">S-03 谱分析</ChapterLink>
+  <ChapterLink href="/projects/lab-rack" dir="next">P-02 家庭实验室</ChapterLink>
 </ChapterNav>

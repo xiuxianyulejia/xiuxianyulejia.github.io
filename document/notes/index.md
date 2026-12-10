@@ -22,6 +22,6 @@ description: 跨项目的现场流水；成功和失败都留，不为好看而�
 4. 在页头写清它后来归属哪个项目，方便回查。
 
 <ChapterNav>
-  <ChapterLink href="/wavebench/projects/toolkit/evidence-pack" dir="prev">S-02 证据归档器</ChapterLink>
-  <ChapterLink href="/wavebench/about" dir="next">关于本站</ChapterLink>
+  <ChapterLink href="/projects/toolkit/evidence-pack" dir="prev">S-02 证据归档器</ChapterLink>
+  <ChapterLink href="/about" dir="next">关于本站</ChapterLink>
 </ChapterNav>

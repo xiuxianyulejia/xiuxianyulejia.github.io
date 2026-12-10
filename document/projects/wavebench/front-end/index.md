@@ -40,6 +40,6 @@ description: 探头、增益、阻抗匹配、参考与锁定。
 - [时钟没有锁定](./02-clock.md) — 链路看似工作，实际输出没有时间基准。
 
 <ChapterNav>
-  <ChapterLink href="/wavebench/projects/wavebench" dir="prev">P-01 项目首页</ChapterLink>
-  <ChapterLink href="/wavebench/projects/wavebench/front-end/01-first-light" dir="next">第一次点亮</ChapterLink>
+  <ChapterLink href="/projects/wavebench" dir="prev">P-01 项目首页</ChapterLink>
+  <ChapterLink href="/projects/wavebench/front-end/01-first-light" dir="next">第一次点亮</ChapterLink>
 </ChapterNav>

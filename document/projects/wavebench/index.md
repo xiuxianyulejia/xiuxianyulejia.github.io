@@ -55,6 +55,6 @@ description: 从探头到分析脚本，搭一条能写进报告的采样链路�
 </StepFlow>
 
 <ChapterNav>
-  <ChapterLink href="/wavebench/projects/" dir="prev">项目地图</ChapterLink>
-  <ChapterLink href="/wavebench/projects/wavebench/front-end" dir="next">S-01 前端与参考时钟</ChapterLink>
+  <ChapterLink href="/projects/" dir="prev">项目地图</ChapterLink>
+  <ChapterLink href="/projects/wavebench/front-end" dir="next">S-01 前端与参考时钟</ChapterLink>
 </ChapterNav>

@@ -51,6 +51,6 @@ $ python3 tools/capture.py --config runs/first-light/config.yaml
 </InfoCard>
 
 <ChapterNav>
-  <ChapterLink href="/wavebench/projects/wavebench/front-end" dir="prev">S-01 前端与参考时钟</ChapterLink>
-  <ChapterLink href="/wavebench/projects/wavebench/front-end/02-clock" dir="next">时钟没有锁定</ChapterLink>
+  <ChapterLink href="/projects/wavebench/front-end" dir="prev">S-01 前端与参考时钟</ChapterLink>
+  <ChapterLink href="/projects/wavebench/front-end/02-clock" dir="next">时钟没有锁定</ChapterLink>
 </ChapterNav>

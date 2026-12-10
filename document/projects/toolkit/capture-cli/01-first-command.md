@@ -27,6 +27,6 @@ $ python3 tools/capture.py --config runs/first-light/config.yaml
 命令的快捷键约定写进文档：按 [[Ctrl]] + [[Shift]] + [[P]] 打开终端后再运行。
 
 <ChapterNav>
-  <ChapterLink href="/wavebench/projects/toolkit/capture-cli" dir="prev">S-01 采集命令行</ChapterLink>
-  <ChapterLink href="/wavebench/projects/toolkit/evidence-pack" dir="next">S-02 证据归档器</ChapterLink>
+  <ChapterLink href="/projects/toolkit/capture-cli" dir="prev">S-01 采集命令行</ChapterLink>
+  <ChapterLink href="/projects/toolkit/evidence-pack" dir="next">S-02 证据归档器</ChapterLink>
 </ChapterNav>

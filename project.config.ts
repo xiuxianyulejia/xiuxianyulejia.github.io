@@ -10,7 +10,7 @@ export default defineProject({
   description: {
     'zh-CN': 'xiuxianyulejia 的技术档案：按项目记录，一个大项目是一条主线，下面拆成可独立阅读的小项目。',
   },
-  base: '/wavebench/',
+  base: '/',
   copyright: 'xiuxianyulejia · 个人技术档案 · 记录过程，也记录结论是怎么来的',
   documentsDir: 'document',
   siteDir: 'site',
@@ -143,7 +143,7 @@ export default defineProject({
     githubLinkRewrite: true,
   },
 
-  favicon: '/wavebench/favicon.svg',
+  favicon: '/favicon.svg',
 
   homeBanner: {
     'zh-CN':

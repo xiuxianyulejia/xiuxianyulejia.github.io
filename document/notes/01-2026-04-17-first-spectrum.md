@@ -21,6 +21,6 @@ description: 外部参考接上以后，14.25 MHz 的峰终于稳定了。
 **今天学会的**：先把仪器面板抄进记录，再怀疑世界。
 
 <ChapterNav>
-  <ChapterLink href="/wavebench/notes" dir="prev">工程笔记</ChapterLink>
-  <ChapterLink href="/wavebench/projects/wavebench/front-end/02-clock" dir="next">S-01 / 时钟没有锁定</ChapterLink>
+  <ChapterLink href="/notes" dir="prev">工程笔记</ChapterLink>
+  <ChapterLink href="/projects/wavebench/front-end/02-clock" dir="next">S-01 / 时钟没有锁定</ChapterLink>
 </ChapterNav>
