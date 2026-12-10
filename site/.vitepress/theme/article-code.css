@@ -1,0 +1,110 @@
+/* 代码块：恒暗色仪器屏（DESIGN.md §3.3） */
+.vp-doc div[class*='language-'] {
+  position: relative;
+  margin: 20px 0;
+  border: 1px solid #233635;
+  border-radius: 4px;
+  background: linear-gradient(160deg, var(--term-bg-from), var(--term-bg-to));
+  overflow: hidden;
+}
+
+.vp-doc div[class*='language-']::before {
+  content: '';
+  display: block;
+  height: 22px;
+  border-bottom: 1px solid #1d302e;
+  background: #0e1a19;
+}
+
+.vp-doc div[class*='language-'] .lang {
+  position: absolute;
+  top: 3px;
+  right: 10px;
+  color: var(--term-dim);
+  font-family: var(--vp-font-mono);
+  font-size: 10px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.vp-doc pre {
+  background: transparent !important;
+  color: var(--term-out);
+  font-family: var(--vp-font-mono);
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.vp-doc code {
+  font-family: var(--vp-font-mono);
+}
+
+.vp-doc :not(pre) > code {
+  padding: 1px 5px;
+  border: 1px solid var(--vp-c-border);
+  border-radius: 3px;
+  background: var(--vp-c-bg-soft);
+  color: var(--vp-c-brand-1);
+  font-size: 0.88em;
+}
+
+.vp-doc .fold-name {
+  font-family: var(--vp-font-mono);
+  font-size: 11px;
+}
+
+/* 代码折叠 */
+.wb-code-fold {
+  margin: 20px 0;
+}
+
+.wb-code-fold > summary {
+  cursor: pointer;
+  padding: 7px 12px;
+  border: 1px solid var(--vp-c-border);
+  border-radius: 4px;
+  background: var(--vp-c-bg-soft);
+  color: var(--vp-c-text-2);
+  font-family: var(--vp-font-mono);
+  font-size: 12px;
+  list-style: none;
+}
+
+.wb-code-fold > summary::before {
+  content: '▸ ';
+  color: var(--vp-c-brand-1);
+}
+
+.wb-code-fold[open] > summary {
+  border-bottom-left-radius: 0;
+  border-bottom-right-radius: 0;
+}
+
+.wb-code-fold[open] > summary::before {
+  content: '▾ ';
+}
+
+.wb-code-fold > div[class*='language-'] {
+  margin-top: 0;
+  border-top-left-radius: 0;
+  border-top-right-radius: 0;
+}
+
+/* kbd 键帽与 C++ 模板参数 */
+.vp-doc kbd {
+  display: inline-block;
+  min-width: 18px;
+  padding: 1px 5px;
+  border: 1px solid var(--vp-c-border-hard);
+  border-bottom-width: 2px;
+  border-radius: 3px;
+  background: var(--vp-c-bg-elv);
+  color: var(--vp-c-text-1);
+  font-family: var(--vp-font-mono);
+  font-size: 11px;
+  text-align: center;
+}
+
+.vp-doc .wb-tpl {
+  color: var(--term-cmd);
+}

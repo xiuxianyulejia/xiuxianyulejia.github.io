@@ -1,0 +1,47 @@
+/* 引用块：校准记录式的左边线，不铺底色 */
+.vp-doc blockquote {
+  position: relative;
+  margin: 22px 0;
+  padding: 12px 18px 12px 20px;
+  border-left: 2px solid var(--vp-c-brand-1);
+  background: var(--vp-c-bg-soft);
+  color: var(--vp-c-text-2);
+}
+
+.vp-doc blockquote::before {
+  content: 'NOTE / 记录';
+  display: block;
+  margin-bottom: 6px;
+  color: var(--vp-c-brand-1);
+  font-family: var(--vp-font-mono);
+  font-size: 10px;
+  letter-spacing: 0.12em;
+}
+
+.vp-doc blockquote p {
+  margin: 0;
+}
+
+.vp-doc blockquote strong {
+  color: var(--vp-c-text-1);
+}
+
+/* 表格细线化 */
+.vp-doc table {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: 14px;
+}
+
+.vp-doc th,
+.vp-doc td {
+  border-bottom: 1px solid var(--vp-c-divider);
+  padding: 9px 12px;
+  text-align: left;
+}
+
+.vp-doc th {
+  color: var(--vp-c-text-2);
+  font-weight: 600;
+  background: var(--vp-c-bg-soft);
+}

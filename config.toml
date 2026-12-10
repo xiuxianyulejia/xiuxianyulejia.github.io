@@ -1,5 +1,0 @@
-# 站点配置（Hugo）
-baseURL = 'https://xiuxianyulejia.github.io/'
-languageCode = 'zh-cn'
-title = '我的技术博客'
-relativeURLs = true

@@ -1,0 +1,32 @@
+name: Export documents to PDF
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 2 * * 1'
+
+permissions:
+  contents: read
+
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    container: pandoc/latex:latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build PDF bundle
+        shell: sh
+        run: |
+          STAMP="$(date -u +%Y%m%d-%H%M)-$(git rev-parse --short HEAD 2>/dev/null || echo nogit)"
+          mkdir -p "dist/pdf-$STAMP"
+          for f in $(find document -name '*.md' | sort); do
+            out="dist/pdf-$STAMP/$(echo "$f" | sed 's#document/##; s#/#_#g; s#\.md$##').pdf"
+            pandoc "$f" -o "$out" -V geometry:margin=2cm || exit 1
+          done
+          echo "OUTPUT=dist/pdf-$STAMP" >> "$GITHUB_ENV"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: wavebench-pdf
+          path: ${{ env.OUTPUT }}

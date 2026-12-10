@@ -1,0 +1,21 @@
+{
+  "name": "xiuxianyulejia-archive",
+  "version": "0.4.0",
+  "private": true,
+  "type": "module",
+  "description": "xiuxianyulejia 的个人技术档案：按项目组织的文档站",
+  "scripts": {
+    "dev": "vitepress dev site",
+    "build": "vitepress build site",
+    "preview": "vitepress preview site"
+  },
+  "dependencies": {
+    "vitepress": "^1.6.4",
+    "vue": "^3.5.13"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "minisearch": "^7.1.2",
+    "typescript": "^5.7.3"
+  }
+}
