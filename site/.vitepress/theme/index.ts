@@ -3,6 +3,7 @@ import type { Theme } from 'vitepress'
 
 import CustomLayout from '../components/Layout.vue'
 
+import HomeHero from '../components/HomeHero.vue'
 import HomeHeroVisual from '../components/HomeHeroVisual.vue'
 import HomeBanner from '../components/HomeBanner.vue'
 import FeatureGrid from '../components/FeatureGrid.vue'
@@ -32,6 +33,7 @@ const theme: Theme = {
   Layout: CustomLayout,
   enhanceApp({ app }) {
     // 首页骨架组件
+    app.component('HomeHero', HomeHero)
     app.component('HomeHeroVisual', HomeHeroVisual)
     app.component('HomeBanner', HomeBanner)
     app.component('FeatureGrid', FeatureGrid)
